@@ -1,0 +1,24 @@
+
+# NUTRITION & DIETETICS KNOWLEDGE BASE
+
+## 1. MACRONUTRIENTS OVERVIEW
+- Protein: Essential for muscle repair, immune function, and enzyme production. Provides 4 calories per gram. Recommended daily intake: 0.8g to 2.0g per kg of body weight depending on activity level. Good sources: chicken, fish, eggs, tofu, lentils, Greek yogurt.
+- Carbohydrates: Primary source of energy for the body and brain. Provides 4 calories per gram. Complex carbs (oats, brown rice, quinoa, sweet potatoes) provide sustained energy and fiber. Simple carbs (sugars, processed foods) cause rapid blood sugar spikes.
+- Fats: Crucial for hormone production, cell membrane structure, and fat-soluble vitamin absorption (A, D, E, K). Provides 9 calories per gram. Focus on healthy unsaturated fats (avocado, olive oil, nuts, seeds). Limit saturated and trans fats.
+
+## 2. HYDRATION & MICRONUTRIENTS
+- Water Intake: Baseline recommendation is around 2.5 to 3.5 liters daily, varying with sweat loss and climate. Adequate hydration supports metabolism and digestion.
+- Micronutrients:
+  - Iron: Essential for oxygen transport in blood. Found in red meat, spinach, beans. Pair with Vitamin C for enhanced absorption.
+  - Calcium & Vitamin D: Crucial for bone health and muscle function. Found in dairy, leafy greens, fortified plant milks, and sunshine.
+  - Vitamin B12: Vital for nerve function and red blood cell production. Primarily in animal products; plant-based diets require supplementation.
+
+## 3. MEAL PLANNING & DIETARY STRATEGIES
+- Weight Loss / Caloric Deficit: Moderate deficit of 300-500 kcal below Total Daily Energy Expenditure (TDEE). Prioritize high-protein and high-fiber foods for satiety.
+- Muscle Growth / Hypertrophy: Caloric surplus of 200-400 kcal combined with progressive resistance training and 1.6-2.2g/kg protein intake.
+- Balanced Plate Rule: Fill 1/2 of your plate with non-starchy vegetables, 1/4 with lean protein, and 1/4 with complex carbohydrates, adding a small portion of healthy fats.
+
+## 4. DIETARY RESTRICTIONS & SPECIAL DIETS
+- Vegetarian/Vegan: Focus on complementary plant proteins (e.g., rice + beans) to obtain all essential amino acids. Monitor B12, Iron, and Zinc intake.
+- Diabetes / Blood Sugar Control: Emphasize low Glycemic Index (GI) carbohydrates, pair carbs with protein/fat, and distribute intake evenly throughout the day.
+- Celiac / Gluten-Free: Avoid wheat, barley, and rye. Safe grains include rice, quinoa, certified gluten-free oats, buckwheat, and corn.
